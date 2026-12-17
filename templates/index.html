@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ config.extra.author_name }}</h1>
+<p>{{ config.extra.author_title }}</p>
+{{ section.content | safe }}
+{% endblock content %}

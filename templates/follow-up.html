@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }} — {{ config.title }}{% endblock title %}
+{% block content %}
+<h1>{{ page.title }}</h1>
+{{ page.content | safe }}
+<form id="quote-follow-up-form">
+  <label for="qf-date">Quote date</label>
+  <input id="qf-date" type="date" required>
+  <label for="qf-client">Client name</label>
+  <input id="qf-client" type="text" placeholder="Alex (example)">
+  <label for="qf-amount">Amount (optional)</label>
+  <input id="qf-amount" type="text" placeholder="$500 (example)">
+  <button type="submit">Plan follow-ups</button>
+</form>
+<div id="quote-follow-up-output" aria-live="polite"></div>
+<script src="{{ get_url(path="js/follow-up.js") | safe }}"></script>
+{% endblock content %}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ config.title }}{% endblock title %}</title>
+<link rel="stylesheet" href="{{ get_url(path="css/style.css") | safe }}">
+</head>
+<body>
+<header>
+  <p class="site-name"><a href="{{ config.base_url | safe }}">{{ config.extra.author_name }}</a></p>
+  <p class="site-title">{{ config.extra.author_title }}</p>
+  <nav>
+    <a href="{{ get_url(path="@/services/_index.md") | safe }}">Services</a>
+    <a href="{{ get_url(path="@/follow-up.md") | safe }}">Quote follow-up</a>
+    <a href="mailto:{{ config.extra.contact_email }}">Contact</a>
+  </nav>
+</header>
+<main>{% block content %}{% endblock content %}</main>
+<footer><p>Built with the quoteboard theme.</p></footer>
+</body>
+</html>
