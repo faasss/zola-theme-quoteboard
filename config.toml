@@ -1,0 +1,10 @@
+base_url = "https://example.com"
+title = "Your Name (example)"
+theme = "quoteboard"
+compile_sass = false
+build_search_index = false
+
+[extra]
+author_name = "Your Name (example)"
+author_title = "Freelance designer (example)"
+contact_email = "you@example.com"
